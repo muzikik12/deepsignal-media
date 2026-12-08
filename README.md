@@ -1,2 +1,2 @@
 # deepsignal-media
-DeepSignal ambient audio for on-demand download
+DeepSignal ambient & radio station audio served via jsDelivr CDN.
