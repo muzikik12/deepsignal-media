@@ -454,6 +454,15 @@
       "bytes": 3984182,
       "url": "https://cdn.jsdelivr.net/gh/muzikik12/deepsignal-media@main/music/290fa22adf.m4a",
       "cover": "https://cdn.jsdelivr.net/gh/muzikik12/deepsignal-media@main/music/290fa22adf_cover.jpg"
+    },
+    {
+      "id": "aa5380284b",
+      "title": "Chemical love",
+      "author": "sam_msc",
+      "dur": 228,
+      "bytes": 3811640,
+      "url": "https://cdn.jsdelivr.net/gh/muzikik12/deepsignal-media@main/music/aa5380284b.m4a",
+      "cover": "https://cdn.jsdelivr.net/gh/muzikik12/deepsignal-media@main/music/aa5380284b_cover.jpg"
     }
   ],
   "host_tz_hours": 1,
