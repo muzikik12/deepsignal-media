@@ -463,6 +463,15 @@
       "bytes": 3811640,
       "url": "https://cdn.jsdelivr.net/gh/muzikik12/deepsignal-media@main/music/aa5380284b.m4a",
       "cover": "https://cdn.jsdelivr.net/gh/muzikik12/deepsignal-media@main/music/aa5380284b_cover.jpg"
+    },
+    {
+      "id": "79c2be23ba",
+      "title": "I am the sun",
+      "author": "sam_msc",
+      "dur": 249,
+      "bytes": 4131412,
+      "url": "https://cdn.jsdelivr.net/gh/muzikik12/deepsignal-media@main/music/79c2be23ba.m4a",
+      "cover": "https://cdn.jsdelivr.net/gh/muzikik12/deepsignal-media@main/music/79c2be23ba_cover.jpg"
     }
   ],
   "host_tz_hours": 1,
