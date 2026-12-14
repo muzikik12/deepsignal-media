@@ -1,10 +1,10 @@
 {
-    "code":  12,
-    "name":  "1.3.1-12-planet-v3",
-    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v12/DeepSignal-1.3.1-12-planet-v3.apk",
-    "date":  "2026-12-14T21:19:33",
+    "code":  13,
+    "name":  "1.3.1-13-planet-v4-opt",
+    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v13/DeepSignal-1.3.1-13-planet-v4-opt.apk",
+    "date":  "2026-12-14T22:06:19",
     "notes":  {
-                  "RU":  "Светло-оранжевые плотные 3D-облака над поверхностью (быстрее планеты), зум 0x-10x, события медленнее в 10 раз и мягкие волны анимаций",
-                  "EN":  "Dense light-orange 3D cloud shell drifting faster than planet, 0x-10x zoom, 10x slower event pacing, and soft Gaussian VFX waves"
+                  "RU":  "Оптимизация планеты (бейк рельефа uTopoTex, куллинг, 30/60 FPS, инерция), отдельные Тайфун и Гроза, тонкий прицел, % заселения всей поверхности и полоска рас в шапке.",
+                  "EN":  "Planet GPU topo baking, culling, adaptive FPS \u0026 inertia, separate Typhoon vortex \u0026 dark Thunderstorm, fading hairline tap reticle, real surface settlement % \u0026 header population bar."
               }
 }
