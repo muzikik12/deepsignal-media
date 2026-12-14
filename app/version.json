@@ -1,10 +1,10 @@
 {
-    "code":  11,
-    "name":  "1.3.1-11-planet-v2",
-    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v11/DeepSignal-1.3.1-11-planet-v2.apk",
-    "date":  "2026-12-14T21:05:48",
+    "code":  12,
+    "name":  "1.3.1-12-planet-v3",
+    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v12/DeepSignal-1.3.1-12-planet-v3.apk",
+    "date":  "2026-12-14T21:19:33",
     "notes":  {
-                  "RU":  "Имена планеты/народов/Творца, границы и зоны войн, облака с галочкой, ночные огни поселений, 6 анимаций катаклизмов (включая Тайфун), шкала времени (1x-365x + отмотка) и исповеди",
-                  "EN":  "Planet/peoples/creator naming, faction borders \u0026 war fronts, toggleable clouds, night city lights, 6 smooth cataclysm VFX incl. Typhoon, timeline scrubbing \u0026 confessions"
+                  "RU":  "Светло-оранжевые плотные 3D-облака над поверхностью (быстрее планеты), зум 0x-10x, события медленнее в 10 раз и мягкие волны анимаций",
+                  "EN":  "Dense light-orange 3D cloud shell drifting faster than planet, 0x-10x zoom, 10x slower event pacing, and soft Gaussian VFX waves"
               }
 }
