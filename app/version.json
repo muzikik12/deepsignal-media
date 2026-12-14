@@ -1,10 +1,10 @@
 {
-    "code":  10,
-    "name":  "1.3.1-10-planet-topo",
-    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v10/DeepSignal-1.3.1-10-planet-topo.apk",
-    "date":  "2026-12-14T19:25:55",
+    "code":  11,
+    "name":  "1.3.1-11-planet-v2",
+    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v11/DeepSignal-1.3.1-11-planet-v2.apk",
+    "date":  "2026-12-14T21:05:48",
     "notes":  {
-                  "RU":  "Топографический 3D-визуал личной планеты, 4 типа мольб (обычные, странные, личные, глобальные) и новые названия народов",
-                  "EN":  "Topographic 3D personal planet shader, 4 plea types (ordinary, weird, personal, global) and updated peoples names"
+                  "RU":  "Имена планеты/народов/Творца, границы и зоны войн, облака с галочкой, ночные огни поселений, 6 анимаций катаклизмов (включая Тайфун), шкала времени (1x-365x + отмотка) и исповеди",
+                  "EN":  "Planet/peoples/creator naming, faction borders \u0026 war fronts, toggleable clouds, night city lights, 6 smooth cataclysm VFX incl. Typhoon, timeline scrubbing \u0026 confessions"
               }
 }
