@@ -1,10 +1,10 @@
 {
-    "code":  14,
-    "name":  "1.3.1-14-planet-v5-borders",
-    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v14/DeepSignal-1.3.1-14-planet-v5-borders.apk",
-    "date":  "2026-12-14T23:28:20",
+    "code":  15,
+    "name":  "1.3.1-15-alien-letters",
+    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v15/DeepSignal-1.3.1-15-alien-letters.apk",
+    "date":  "2026-12-17T22:42:51",
     "notes":  {
-                  "RU":  "Плавные линии границ в цвет расы без заливки, точки поселений 1–2 px и расширенный генератор мольб (28 сюжетов с антиповтором).",
-                  "EN":  "Smooth race-colored territory border lines without fill, 1–2px settlement dots, and expanded 28-plot non-repeating confession/plea generator."
+                  "RU":  "Инопланетные письма: при написании выбирай язык расы — Плазма, Эхо, Световой куб или Соты. Получатель видит знаки, дешифратор переводит их в текст. Рисование на замёрзшем стекле убрано.",
+                  "EN":  "Alien letters: pick a race language when writing - Plasma, Echo, Light cube or Honeycomb. The reader sees the signs and the decoder turns them into text. Drawing on frozen glass is removed."
               }
 }
