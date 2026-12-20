@@ -1,10 +1,10 @@
 {
-    "code":  15,
-    "name":  "1.3.1-15-alien-letters",
-    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v15/DeepSignal-1.3.1-15-alien-letters.apk",
-    "date":  "2026-12-17T22:42:51",
+    "code":  17,
+    "name":  "1.3.3-17-vors-runes",
+    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v17/DeepSignal-1.3.3-17-vors-runes.apk",
+    "date":  "2026-12-20T09:34:28",
     "notes":  {
-                  "RU":  "Инопланетные письма: при написании выбирай язык расы — Плазма, Эхо, Световой куб или Соты. Получатель видит знаки, дешифратор переводит их в текст. Рисование на замёрзшем стекле убрано.",
-                  "EN":  "Alien letters: pick a race language when writing - Plasma, Echo, Light cube or Honeycomb. The reader sees the signs and the decoder turns them into text. Drawing on frozen glass is removed."
+                  "RU":  "Рисунок в пространстве: в окне письма «Нарисовать» — светящиеся линии в 3D, таймлайн до минуты. Письмо приходит пустым, подуй или проведи пальцем — рисунок проявится. Эхо: волна проявляет руны, высеченные в стене. Выбрал язык письма — сразу видишь, что получит адресат.",
+                  "EN":  "Drawing in space: tap Draw in the letter window for glowing 3D lines with a timeline up to a minute. The letter arrives empty; blow or swipe and the drawing appears. Echo: the wave reveals runes carved in the wall. Pick a letter language and you instantly see what the reader will get."
               }
 }
