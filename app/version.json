@@ -1,10 +1,10 @@
 {
-    "code":  19,
-    "name":  "1.3.5-19-vors-echo-cube",
-    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v19/DeepSignal-1.3.5-19-vors-echo-cube.apk",
-    "date":  "2026-12-20T11:54:17",
+    "code":  21,
+    "name":  "1.3.7-21-vors-tools-menu",
+    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v21/DeepSignal-1.3.7-21-vors-tools-menu.apk",
+    "date":  "2026-12-20T14:14:06",
     "notes":  {
-                  "RU":  "Ворс: светящийся рисунок в пространстве в меню игр рядом с мандалой. Вдвоём вживую — по очереди, ход 5 секунд, лёд и тлеющий уголь. Одному — нарисуй и отпусти в эфир, кто-то дорисует и вернёт, до 7 слоёв. Языки рас снова побуквенные. Эхо: фигуры из каменных блоков вместо рун. Световой куб: простые понятные формы.",
-                  "EN":  "Vors: a glowing drawing in space, in the games menu next to the mandala. Together live — taking turns, 5 seconds each, ice and smouldering coal. Alone — draw and let it go into the ether; someone may add to it and send it back, up to 7 layers. Alien languages are letter by letter again. Echo: figures built from stone blocks instead of runes. Light cube: simple, readable shapes."
+                  "RU":  "Ворс: ластик и сдвиг линии. При записи стирание и движение ложатся в таймлайн и проигрываются — линия гаснет с искрами или плывёт. Меню короче: архив, поддержка и нарушение прав в одном пункте, чёрный список — в профиле. Световой куб плавнее, Эхо — сквозные проёмы в стене, Соты — знаки из двух ячеек.",
+                  "EN":  "Vors: eraser and line move tools. While recording, erasing and moving go into the timeline and play back — the line fades out in sparks or drifts. Shorter menu: archive; support and copyright claims in one item; blocked stations moved to the profile. Light cube is smoother, Echo shows openings through the wall, Hive signs are made of two cells."
               }
 }
