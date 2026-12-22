@@ -1,10 +1,10 @@
 {
-    "code":  21,
-    "name":  "1.3.7-21-vors-tools-menu",
-    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v21/DeepSignal-1.3.7-21-vors-tools-menu.apk",
-    "date":  "2026-12-20T14:14:06",
+    "code":  22,
+    "name":  "1.3.8-22-fire-wave",
+    "url":  "https://github.com/muzikik12/deepsignal-media/releases/download/app-v22/DeepSignal-1.3.8-22-fire-wave.apk",
+    "date":  "2026-12-22T18:37:45",
     "notes":  {
-                  "RU":  "Ворс: ластик и сдвиг линии. При записи стирание и движение ложатся в таймлайн и проигрываются — линия гаснет с искрами или плывёт. Меню короче: архив, поддержка и нарушение прав в одном пункте, чёрный список — в профиле. Световой куб плавнее, Эхо — сквозные проёмы в стене, Соты — знаки из двух ячеек.",
-                  "EN":  "Vors: eraser and line move tools. While recording, erasing and moving go into the timeline and play back — the line fades out in sparks or drifts. Shorter menu: archive; support and copyright claims in one item; blocked stations moved to the profile. Light cube is smoother, Echo shows openings through the wall, Hive signs are made of two cells."
+                  "RU":  "Новый инопланетный язык писем: «Волна огня», с масштабом и скоростью. Письмо, написанное без сети, сохранится и уйдёт само. Жалоба и блокировка в совместном рисовании. Меньше расход батареи в фоне. Исправлены переводы. Новая почта поддержки: deeeep.signal@gmail.com",
+                  "EN":  "New alien letter language: Fire Wave, with zoom and speed. Letters written offline are saved and sent later. Report and block in shared drawing. Lower battery use in the background. Translation fixes. New support email: deeeep.signal@gmail.com"
               }
 }
